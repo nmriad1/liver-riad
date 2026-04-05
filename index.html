@@ -1,14 +1,167 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Liver Riad</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liver Riad</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:15px 20px;
+  background:#020617;
+  position:sticky;
+  top:0;
+}
+
+header h1{
+  color:#22c55e;
+}
+
+nav a{
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h2{
+  font-size:28px;
+}
+
+.hero p{
+  margin:10px 0;
+  color:#cbd5f5;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 20px;
+  background:#22c55e;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+}
+
+/* PRODUCTS */
+.products{
+  padding:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+}
+
+.card{
+  background:#1e293b;
+  padding:15px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  border-radius:8px;
+}
+
+.price{
+  color:#22c55e;
+  margin:8px 0;
+}
+
+/* PAYMENT */
+.payment{
+  text-align:center;
+  padding:30px;
+  background:#020617;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:15px;
+  background:black;
+}
+</style>
 </head>
-<body style="background:black;color:white;text-align:center">
 
-<h1>Liver Riad 🔥</h1>
-<p>Website Ready</p>
+<body>
 
-<p>bKash: 01750867551</p>
+<header>
+  <h1>Liver Riad 🔥</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to Liver Riad</h2>
+  <p>Best Online Shop in Bangladesh 💯</p>
+  <a class="btn" href="https://wa.me/8801750867551">Order Now</a>
+</section>
+
+<section class="products">
+  <h2 style="text-align:center;margin-bottom:15px;">Products</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150">
+      <h3>Product 1</h3>
+      <p class="price">500৳</p>
+      <a class="btn" href="#">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150">
+      <h3>Product 2</h3>
+      <p class="price">800৳</p>
+      <a class="btn" href="#">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150">
+      <h3>Product 3</h3>
+      <p class="price">1200৳</p>
+      <a class="btn" href="#">Buy Now</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="payment">
+  <h2>Payment Method</h2>
+  <p>bKash: 01750867551</p>
+</section>
+
+<footer>
+  <p>© 2026 Liver Riad</p>
+</footer>
 
 </body>
 </html>
